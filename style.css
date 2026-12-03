@@ -1,17 +1,12 @@
-/* Colors (change these to restyle the whole page) */
-
 :root {
-    --black: #0a0c10;       /* page background */
-    --card: #121722;        /* card background */
-    --line: #26365a;        /* thin borders */
-    --blue: #1a5fe6;        /* main blue (buttons, motto band) */
-    --blue-bright: #5aa2ff; /* blue for text on dark */
+    --black: #0a0c10;      
+    --card: #121722;      
+    --line: #26365a;        
+    --blue: #1a5fe6;        
+    --blue-bright: #5aa2ff; 
     --text: #e8eefc;
     --muted: #9aa8c7;
 }
-
-
-/* General Settings */
 
 * {
     margin: 0;
@@ -47,40 +42,6 @@ section {
     max-width: 960px;
     margin: 0 auto;
 }
-
-/* section titles with a blue line running to the right */
-section h2 {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-    font-size: clamp(30px, 5vw, 44px);
-    letter-spacing: 0.02em;
-    margin-bottom: 36px;
-}
-
-section h2::after {
-    content: "";
-    flex: 1;
-    min-width: 40px;
-    height: 3px;
-    background-color: var(--blue);
-}
-
-.label {
-    color: var(--blue-bright);
-    font-weight: 600;
-    font-size: 17px;
-    letter-spacing: 0.08em;
-    margin-bottom: 14px;
-}
-
-a:focus-visible {
-    outline: 3px solid var(--blue-bright);
-    outline-offset: 3px;
-}
-
-
-/* Navigation */
 
 nav {
     position: sticky;
@@ -123,9 +84,6 @@ nav ul a:hover {
     border-bottom-color: var(--blue-bright);
 }
 
-
-/* Home */
-
 .hero {
     position: relative;
     overflow: hidden;
@@ -133,7 +91,6 @@ nav ul a:hover {
     padding-bottom: 100px;
 }
 
-/* a big circle line, like a basketball court's center circle */
 .hero::before {
     content: "";
     position: absolute;
@@ -178,7 +135,7 @@ nav ul a:hover {
 }
 
 
-/* Profile */
+/*Profile*/
 
 .stats {
     display: grid;
@@ -229,7 +186,7 @@ nav ul a:hover {
 }
 
 
-/* Hobbies */
+/*Hobbies*/
 
 .cards {
     display: grid;
@@ -264,7 +221,7 @@ nav ul a:hover {
 }
 
 
-/* Inspiration */
+/*Inspiration*/
 
 .pills {
     display: flex;
@@ -299,7 +256,7 @@ nav ul a:hover {
 }
 
 
-/* Thoughts */
+/*Thoughts*/
 
 .thoughts-row {
     display: flex;
@@ -326,7 +283,7 @@ nav ul a:hover {
 }
 
 
-/* Motto */
+/*Motto*/
 
 .motto {
     background-color: var(--blue);
@@ -346,19 +303,6 @@ nav ul a:hover {
     line-height: 1.25;
     letter-spacing: 0.01em;
 }
-
-
-/* Footer */
-
-footer {
-    text-align: center;
-    padding: 36px 24px;
-    color: var(--muted);
-    font-size: 16px;
-}
-
-
-/* Respect people who turn animations off */
 
 @media (prefers-reduced-motion: reduce) {
     html {
